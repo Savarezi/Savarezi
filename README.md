@@ -63,7 +63,7 @@
 <p align="center">
   <img src="https://github.com/user-attachments/assets/8470ff13-6e71-4360-b81d-d5222a265092" alt="aws-re-start-graduate" height="110" />
   &nbsp;&nbsp;
-  <img src="assets/oracle-oci-ai-foundations-associate-2026.svg" alt="Oracle Certified Foundations Associate - Oracle Cloud Infrastructure AI 2026" height="110" />
+  <img src="https://github.com/user-attachments/assets/b932450b-27ea-4da7-8206-bdf8cf1d3e14" alt="Oracle Certified Foundations Associate - Oracle Cloud Infrastructure AI 2026" height="110" />
 </p>
 
 ---
