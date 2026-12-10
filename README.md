@@ -19,11 +19,12 @@
 </h2>
 
 --
-- 🌱 Formada em **Análise de Dados com Python** 🐍📊 e estudante de **Análise e Desenvolvimento de Sistemas** 💻📚.  
-- 💻 Desenvolvimento de Software, Dados e Automação de Processos
-- ☁️ Programa **AWS re/Start** — Escola da Nuvem  
-- 🤖 Automação com **N8N**, IA, APIs e Workflows Automatizados   
-- 😄 Pronomes: **Ela/Dela** 🏳️‍⚧️
+-  Formada em **Análise de Dados com Python**
+- **Análise e Desenvolvimento de Sistemas** .  
+-  Desenvolvimento de Software, Dados e Automação de Processos
+-  Programa **AWS re/Start** — Escola da Nuvem  
+-  Automação com **N8N**, IA, APIs e Workflows Automatizados   
+-  Pronomes: **Ela/Dela** 🏳️‍⚧️
 
 ---
 ### 📬 Conecte-se comigo:
