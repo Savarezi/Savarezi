@@ -66,7 +66,7 @@
   width="100"
 />
 <img
-  src="assets/oracle-oci-ai-foundations-associate-2026.jpg"
+  src="assets/oracle-oci-ai-foundations-associate-2026.svg"
   alt="Oracle Certified Foundations Associate - Oracle Cloud Infrastructure AI 2026"
   width="100"
 />
