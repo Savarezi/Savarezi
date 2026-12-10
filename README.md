@@ -65,6 +65,11 @@
   alt="aws-re-start-graduate"
   width="100"
 />
+<img
+  src="assets/oracle-oci-ai-foundations-associate-2026.jpg"
+  alt="Oracle Certified Foundations Associate - Oracle Cloud Infrastructure AI 2026"
+  width="100"
+/>
 
 ---
 
