@@ -45,10 +45,10 @@ Estudo **Análise e Desenvolvimento de Sistemas** e construo soluções com **in
 
 | Projeto | O que faz |
 |---|---|
-| **Agentes Autônomos — FIAP** | Estudos e projeto final com agentes de IA, ferramentas, memória e orquestração. |
-| **Motor de Análise Macroeconômica** | Automação financeira com TypeBot, FastAPI e IA para análise de cenários. |
-| **Planej.ai** | Aplicação em React e TypeScript com IA para planejamento. |
-| **Garimpo Delas** | Plataforma para doar, compartilhar e trocar itens, com publicação assistida por IA. |
+| [**Agentes Autônomos — FIAP**](https://github.com/Savarezi/agentes-autonomos-fiap) | Estudos e projeto final com agentes de IA, ferramentas, memória e orquestração. |
+| [**Motor de Análise Macroeconômica**](https://github.com/Savarezi/macro-scenario-engine) | Automação financeira com TypeBot, FastAPI e IA para análise de cenários. |
+| [**Planej.ai**](https://github.com/Savarezi/PlanejAI) | Aplicação em React e TypeScript com IA para planejamento. |
+| [**Garimpo Delas**](https://patyalves.netlify.app/) | Plataforma para doar, compartilhar e trocar itens, com publicação assistida por IA. |
 
 ---
 
