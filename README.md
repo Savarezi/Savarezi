@@ -1,83 +1,86 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0201d8&height=220&section=header"/>
-
-<h1 align="center">👩‍💻 Hello, World! 🌍</h1>
-<h3 align="center">Welcome to my GitHub profile! ✨</h3>
-
-<h2 align="center">
-  I am <strong>Patrícia de Oliveira</strong>
-  <img
-    src="https://github.com/user-attachments/assets/c3a37433-d1b6-4bc8-90fc-4e6d8f064d1c"
-    alt="Patrícia"
-    width="60"
-    align="center"
-  />
-</h2>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0f766e,100:22c55e&height=180&section=header&text=Patr%C3%ADcia%20Oliveira&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=IA%20%C2%B7%20Dados%20%C2%B7%20Automa%C3%A7%C3%A3o%20%C2%B7%20Desenvolvimento%20de%20Software&descSize=16&descAlignY=58"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3500&pause=1000&color=7B68EE&center=true&vCenter=true&width=900&lines=Desenvolvedora+de+Software;Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Apaixonada+por+IA%2C+n8n+e+Automa%C3%A7%C3%B5es;Sempre+aprendendo+algo+novo+%F0%9F%9A%80" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=22C55E&center=true&vCenter=true&width=900&lines=Agentes+de+Intelig%C3%AAncia+Artificial;Python%2C+Dados+e+Analytics;Automa%C3%A7%C3%A3o+com+APIs+e+n8n;Transformando+problemas+reais+em+solu%C3%A7%C3%B5es" alt="Frases digitadas" />
 </p>
-</h2>
 
---
--  Formada em **Análise de Dados com Python**
-- **Análise e Desenvolvimento de Sistemas** .  
--  Desenvolvimento de Software, Dados e Automação de Processos
--  Programa **AWS re/Start** — Escola da Nuvem  
--  Automação com **N8N**, IA, APIs e Workflows Automatizados   
--  Pronomes: **Ela/Dela** 🏳️‍⚧️
-
----
-### 📬 Conecte-se comigo:
-
-<a href="https://www.linkedin.com/in/savarezi">
-  <img src="https://img.shields.io/badge/-LinkedIn-6f42c1?style=for-the-badge&logo=linkedin&logoColor=fff">
-</a>
-
----
- 🌐 [Portfólio Online](https://patyalves.netlify.app/)
----
-
-##
-
-
-## 🛠 &nbsp;Languages & Techs
-
-### Tools
-
-[![Development Tools](https://skillicons.dev/icons?i=docker,postman,git,github,figma,vercel,cypress,apple,windows,vscode,idea,npm,pnpm,bash)](https://github.com/Savarezi)
-
-
-[![Back-end Development Skills](https://skillicons.dev/icons?i=python,django,c,cs,java,spring,php)](https://github.com/Savarezi)
-
-### Front-end
-
-[![Front-end Development Skills](https://skillicons.dev/icons?i=html,css,js,react,bootstrap)](https://github.com/Savarezi)
-
-### Database
-
-[![Database Skills](https://skillicons.dev/icons?i=mysql,postgresql,sqlite,supabase)](https://github.com/Savarezi)
-
-
-
----
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/8470ff13-6e71-4360-b81d-d5222a265092" alt="aws-re-start-graduate" height="110" />
+  <a href="https://www.linkedin.com/in/savarezi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://patyalves.netlify.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"/></a>
+  <a href="https://github.com/Savarezi?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositórios"/></a>
+</p>
+
+---
+
+### Sobre mim
+
+Estudo **Análise e Desenvolvimento de Sistemas** e construo soluções com **inteligência artificial, dados, automação e desenvolvimento de software**. Meu foco é entender o problema real, organizar os dados e criar ferramentas simples, úteis e mensuráveis.
+
+- Agentes de IA e automações com Python, APIs e n8n
+- Análise de dados, dashboards e apoio à decisão
+- Formação em Análise de Dados com Python
+- AWS re/Start — Escola da Nuvem
+- Pronomes: ela/dela
+
+---
+
+### Stack principal
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,react,html,css,git,github,docker,postgres,mysql,supabase,vercel,vscode&perline=14" alt="Tecnologias"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Intelig%C3%AAncia%20Artificial-111827?style=flat-square&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white"/>
+  <img src="https://img.shields.io/badge/APIs-0F766E?style=flat-square"/>
+  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white"/>
+</p>
+
+---
+
+### Projetos em destaque
+
+| Projeto | O que faz |
+|---|---|
+| **Agentes Autônomos — FIAP** | Estudos e projeto final com agentes de IA, ferramentas, memória e orquestração. |
+| **Motor de Análise Macroeconômica** | Automação financeira com TypeBot, FastAPI e IA para análise de cenários. |
+| **Planej.ai** | Aplicação em React e TypeScript com IA para planejamento. |
+| **Garimpo Delas** | Plataforma para doar, compartilhar e trocar itens, com publicação assistida por IA. |
+
+---
+
+### GitHub em movimento
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Savarezi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=22c55e&icon_color=22c55e&text_color=e5e7eb" alt="Estatísticas do GitHub"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Savarezi&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=22c55e&text_color=e5e7eb" alt="Linguagens mais usadas"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Savarezi&theme=tokyo-night&hide_border=true&bg_color=020617&color=22c55e&line=22c55e&point=ffffff" alt="Gráfico de atividade"/>
+</p>
+
+---
+
+### Certificações
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/8470ff13-6e71-4360-b81d-d5222a265092" alt="AWS re/Start Graduate" height="110"/>
   &nbsp;&nbsp;
-  <img src="https://github.com/user-attachments/assets/b932450b-27ea-4da7-8206-bdf8cf1d3e14" alt="Oracle Certified Foundations Associate - Oracle Cloud Infrastructure AI 2026" height="110" />
+  <img src="https://github.com/user-attachments/assets/b932450b-27ea-4da7-8206-bdf8cf1d3e14" alt="Oracle Certified Foundations Associate - OCI AI 2026" height="110"/>
+</p>
+
+<p align="center">
+  <strong>FIAP — Agentes Autônomos (Agentic AI)</strong> · <strong>Oracle OCI AI Foundations Associate</strong> · <strong>AWS Knowledge: Amazon Connect Fundamentals</strong>
 </p>
 
 ---
 
+<p align="center">
+  <em>Se eu não souber resolver sem IA, a IA vai automatizar o caos.</em>
+</p>
 
-
-### ✨ Frase  
-
-> *"Programar é como resolver um quebra-cabeça infinito!"*  
-
----
-
-
-
-
-
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:22c55e,50:0f766e,100:020617&height=90&section=footer"/>
