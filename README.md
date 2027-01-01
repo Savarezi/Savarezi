@@ -55,12 +55,16 @@ Estudo **Análise e Desenvolvimento de Sistemas** e construo soluções com **in
 ### GitHub em movimento
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Savarezi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=22c55e&icon_color=22c55e&text_color=e5e7eb" alt="Estatísticas do GitHub"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Savarezi&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=22c55e&text_color=e5e7eb" alt="Linguagens mais usadas"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Savarezi&theme=tokyonight" alt="Resumo do perfil no GitHub"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Savarezi&theme=tokyo-night&hide_border=true&bg_color=020617&color=22c55e&line=22c55e&point=ffffff" alt="Gráfico de atividade"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Savarezi&theme=tokyonight" alt="Repositórios por linguagem"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Savarezi&theme=tokyonight" alt="Linguagens com mais commits"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Savarezi&theme=tokyo-night&hide_border=true&bg_color=020617&color=22c55e&line=22c55e&point=ffffff&area=true" alt="Gráfico de atividade"/>
 </p>
 
 ---
